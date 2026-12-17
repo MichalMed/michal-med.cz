@@ -1,0 +1,49 @@
+# Michal Med
+
+> Consultant for metadata, catalogues and data interoperability (Czech Republic). Metadata audits, metadata profiles based on DCAT-AP, CCMM, INSPIRE and ISO 19115/19139, metadata catalogues for INSPIRE and DCAT-AP, infrastructure and methodology for SKOS vocabularies. Works in Czech and English, as a consultant and implementer, often as a subcontractor or named expert in public tenders.
+
+## Pages
+
+- [Profile in English](https://michal-med.cz/en/): services, references, background and contact
+- [Profil v češtině](https://michal-med.cz/): the same content in Czech
+
+## Services
+
+- Metadata audit against INSPIRE, ISO 19115/19139, DCAT-AP or CCMM
+- Designing and adapting metadata profiles, including mappings (DataCite, GeoDCAT-AP, local repository metadata)
+- Choosing, configuring and launching metadata catalogues for INSPIRE and DCAT-AP, migrating records, connecting harvesting
+- Infrastructure for creating, versioning and publishing SKOS vocabularies and code lists
+- Methodology and consulting for vocabulary creation
+- Subcontractor or named expert for IS, GIS and geoportal suppliers
+
+## Standards and tools
+
+INSPIRE, ISO 19115/19139, OGC services, GeoDCAT-AP, DCAT-based metadata, CCMM, DataCite, OFN, RDF/OWL, SKOS, SHACL, JSON-LD, SPARQL, GeoNetwork, GeoServer, Dataspecer, TermIt, GraphDB, XSLT 3.0, Python (rdflib, pyld)
+
+## Selected references
+
+- 2026: Catalogue record generator (CTU)
+- 2026: Metadata catalogue design, Czech Road and Motorway Directorate (as subcontractor)
+- 2024–2026: SoilWise, Horizon Europe; responsible for metadata standardisation
+- Since 2024: Czech Core Metadata Model (CCMM), lead author; version 2.0.0 in October 2026 (EOSC CZ)
+- Since 2024: Semantic interoperability in EOSC; main author of "Landscape of the EOSC Semantic Interoperability in 2025", co-author of "Practical Semantic Interoperability recommendations for the EOSC Federation", member of the EOSC Association Semantic Interoperability Task Force
+- 2024: Metadata transformation to INSPIRE requirements, Správa železnic (as subcontractor)
+- 2023–2024: Design of a server for publishing and describing large raster data, Frequentis (as subcontractor)
+- 2023: Metadata transformation to INSPIRE requirements, Prague Institute of Planning and Development (as subcontractor)
+- 2022: Metadata catalogue design, Free State of Thuringia (as subcontractor)
+- 2022: ESPUS, efficient management of spatial data and services, Ministry of Environment of the Slovak Republic
+- 2017–2024: Open government data at the Czech Ministry of the Interior and the Digital and Information Agency (Open Data II, KODI); spatial information expert, later head of production line development
+- Since 2015: Ontologies and concept vocabularies, CTU
+- 2012–2019: National extensions of INSPIRE data specifications, Czech Office for Surveying, Mapping and Cadastre
+
+## Background
+
+- Ph.D. in geodesy, cartography and geoinformatics, Czech Technical University in Prague
+- Interoperability analyst at CESNET within EOSC since 2024; teaches Ontologies and the Semantic Web at CTU
+
+## Contact
+
+- E-mail: see the contact section of the pages above
+- LinkedIn: https://www.linkedin.com/in/med-michal/
+- ORCID: https://orcid.org/0000-0002-3844-426X
+- GitHub: https://github.com/MichalMed
